@@ -1,0 +1,64 @@
+{
+  "redirects": [
+    {
+      "source": "/about.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html",
+      "permanent": true
+    },
+    {
+      "source": "/buying-guide-multigenerational-homes-las-vegas.html",
+      "destination": "/dual-master-suite-homes-las-vegas.html",
+      "permanent": true
+    },
+    {
+      "source": "/benefits-multigenerational-living-las-vegas.html",
+      "destination": "/dual-master-suite-homes-las-vegas.html",
+      "permanent": true
+    },
+    {
+      "source": "/homes-with-casitas-las-vegas.html",
+      "destination": "/dual-master-suite-homes-las-vegas.html",
+      "permanent": true
+    },
+    {
+      "source": "/henderson-multi-gen-homes.html",
+      "destination": "/dual-master-suite-homes-las-vegas.html",
+      "permanent": true
+    },
+    {
+      "source": "/west-summerlin-multi-gen-homes.html",
+      "destination": "/dual-master-suite-homes-las-vegas.html",
+      "permanent": true
+    },
+    {
+      "source": "/north-las-vegas-multi-gen-homes.html",
+      "destination": "/dual-master-suite-homes-las-vegas.html",
+      "permanent": true
+    },
+    {
+      "source": "/las-vegas-neighborhoods-multigenerational-living.html",
+      "destination": "/dual-master-suite-homes-las-vegas.html",
+      "permanent": true
+    },
+    {
+      "source": "/multigenerational-home-features.html",
+      "destination": "/dual-master-suite-homes-las-vegas.html",
+      "permanent": true
+    },
+    {
+      "source": "/financing-multigenerational-homes.html",
+      "destination": "/dual-master-suite-homes-las-vegas.html",
+      "permanent": true
+    }
+  ]
+}
